@@ -1,0 +1,28 @@
+# Build output
+bin/
+obj/
+**/obj/
+.vs/
+*.user
+*.suo
+*.ncb
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.VC.opendb
+ipch/
+*.pdb
+*.ilk
+*.exp
+*.iobj
+*.ipdb
+
+# Dependencies (clone/build via scripts/setup.ps1)
+third_party/
+
+# Model weights and download cache
+models/*
+!models/.gitkeep
+
+# Local temp / debug scripts
+_inspect_*.py
